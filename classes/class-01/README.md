@@ -21,9 +21,11 @@ take-home and every class after it can start from your own repository.
    Enterprise account. Check that the Code tab opens.
 3. Sign in at https://github.com.
 4. Ask Claude to install the GitHub command-line client for your computer.
-5. Make your own private repository from the course template (its address is on slide
-   28 once the template exists). Use the template rather than forking it: a fork of a
-   public repository is public.
+5. Make your own private repository from the course template,
+   `scripps-ai-enablement/agentic-ai-2027-template` (also on slide 28). Use the
+   template rather than forking it: a fork of a public repository is public. Step 6 of
+   the setup guide has the request to hand Claude, and step 7 adds the instructors as
+   collaborators so they can read your work.
 6. Edit the repository's README to add your name and what you hope to get out of the
    course, then commit and push. You can do this by hand, or hand Claude the request
    on slide 27:
