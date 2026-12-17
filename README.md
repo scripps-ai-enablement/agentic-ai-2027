@@ -15,3 +15,4 @@ everything here in the browser.
 | Class | Date | |
 |---|---|---|
 | 1 | Tue 5 Jan | [AI and you: what it is, how to work with it, and getting set up](classes/class-01/README.md) |
+| 2 | Thu 7 Jan | [Prompt engineering: getting to know the model, and steering it](classes/class-02/README.md) |

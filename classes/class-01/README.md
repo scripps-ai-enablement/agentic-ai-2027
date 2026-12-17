@@ -54,7 +54,7 @@ repository with your first commit in it.
 
 ## Before next class
 
-Written to the student. Not graded; class 2 opens by sharing how it went.
+Not graded; class 2 opens by sharing how it went.
 
 **First, today.** Email your top three diseases to the instructors,
 bgood@scripps.edu and asu@scripps.edu, by the end of the day (slide 24). Say if you
