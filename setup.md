@@ -58,17 +58,21 @@ browser.
 
 Claude works inside a folder you choose, and it can only see and change what is in
 that folder, so give the course a folder of its own. Using Finder, File Explorer or
-your file manager, make a folder called `course` inside your Documents folder.
+your file manager, make a folder called `agentic-ai` in your home folder: the one named
+after you, which holds Documents and Downloads (in Finder, **Go > Home**; in File
+Explorer, `C:\Users\` and then your username). Put it beside Documents rather than
+inside it. Documents is often copied to iCloud or OneDrive as you work, and that
+copying interferes with the thousands of small files Git and Python keep.
 
 In the desktop app's Code tab, click the project folder control (next to the
-environment selector), choose the `course` folder, and start a session. Leave the
+environment selector), choose the `agentic-ai` folder, and start a session. Leave the
 permission mode on **Manual**, the setting in which Claude asks before it changes a
 file or runs a command, so that you see every command during setup.
 
 In the terminal, move into the folder and start Claude there:
 
-- **macOS or Linux:** `cd ~/Documents/course` and then `claude`
-- **Windows:** `cd $HOME\Documents\course` and then `claude`
+- **macOS or Linux:** `cd ~/agentic-ai` and then `claude`
+- **Windows:** `cd $HOME\agentic-ai` and then `claude`
 
 ## 3. Ask Claude to set up Git and GitHub
 
@@ -164,19 +168,27 @@ history, and it belongs to you rather than to the course. Paste this request int
 Claude:
 
 > Using the GitHub CLI, create a private repository in my GitHub account called
-> agentic-ai-2027 from the template
+> my-agentic-ai-2027 from the template
 > scripps-ai-enablement/agentic-ai-2027-template, and clone it into this folder.
-> Then add a file called SETUP-CHECK.md that says my Claude and GitHub setup works,
-> with today's date. Commit it with a clear message, push it to GitHub, and give me
-> the web address of the commit.
+> Then, inside the cloned repository, add a file called SETUP-CHECK.md that says my
+> Claude and GitHub setup works, with today's date. Commit it with a clear message,
+> push it to GitHub, and give me the web address of the commit.
 
 Expect it to ask for something like
-`gh repo create agentic-ai-2027 --template scripps-ai-enablement/agentic-ai-2027-template --private --clone`, then
+`gh repo create my-agentic-ai-2027 --template scripps-ai-enablement/agentic-ai-2027-template --private --clone`, then
 `git add`, `git commit` and `git push`. When it finishes, open the address it gives
 you. You should see your commit, with your GitHub username on it, in a private
 repository under your own account. That is the whole loop this guide set out to build:
 a repository copied into your account, downloaded, changed, and pushed back, with
 Claude doing the work and you approving it.
+
+**From now on, open the repository itself in Claude.** Your repository is the folder
+`my-agentic-ai-2027` inside `agentic-ai`. In the desktop app's Code tab, click the
+project folder control, choose `my-agentic-ai-2027`, and start a new session (in the
+terminal, `cd my-agentic-ai-2027` and then `claude`). Claude asks whether you trust the
+folder; say yes. It is your own repository, and trusting it is what lets Claude use
+the instructions and the `setup-class` skill the template put there. Every class
+starts from this folder, not from `agentic-ai`.
 
 ## 7. Give the instructors access
 
@@ -185,7 +197,7 @@ instructors need to see yours to read your work during the term. Their GitHub
 usernames are `goodb` (Ben Good) and `andrewsu` (Andrew Su). Paste this request into
 Claude:
 
-> Add goodb and andrewsu as collaborators on my repository agentic-ai-2027, then
+> Add goodb and andrewsu as collaborators on my repository my-agentic-ai-2027, then
 > show me the pending invitations.
 
 Expect one `gh api --method PUT` command for each instructor, ending in
