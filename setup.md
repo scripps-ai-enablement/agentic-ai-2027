@@ -190,19 +190,21 @@ folder; say yes. It is your own repository, and trusting it is what lets Claude 
 the instructions and the `setup-class` skill the template put there. Every class
 starts from this folder, not from `agentic-ai`.
 
-## 7. Give the instructors access
+## 7. Give the teaching team access
 
 A private repository is visible to nobody but you until you add people to it, and the
-instructors need to see yours to read your work during the term. Their GitHub
-usernames are `goodb` (Ben Good) and `andrewsu` (Andrew Su). Paste this request into
-Claude:
+instructors and teaching assistants need to see yours to read your work and answer
+your questions during the term. The instructors' GitHub usernames are `goodb` (Ben
+Good) and `andrewsu` (Andrew Su); the teaching assistants' are `shelby678`,
+`quental96`, `samfield1` and `HaotianFrankZhang`. Paste this request into Claude:
 
-> Add goodb and andrewsu as collaborators on my repository my-agentic-ai-2027, then
-> show me the pending invitations.
+> Add goodb, andrewsu, shelby678, quental96, samfield1 and HaotianFrankZhang as
+> collaborators on my repository my-agentic-ai-2027, then show me the pending
+> invitations.
 
-Expect one `gh api --method PUT` command for each instructor, ending in
+Expect one `gh api --method PUT` command for each person, ending in
 `collaborators/` and their username, and then `gh api` on the repository's
-`invitations`. Each instructor receives an invitation to accept, and until they do,
+`invitations`. Each of them receives an invitation to accept, and until they do,
 they are listed as pending on the repository's **Settings** page under
 **Collaborators**. On a repository in a personal account, collaborators can read and
 push to it but cannot change its settings, make it public, or delete it; GitHub

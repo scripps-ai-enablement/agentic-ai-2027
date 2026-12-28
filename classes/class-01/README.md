@@ -43,8 +43,8 @@ request using the request in step 6, with the diff read before approving the mer
 
 **If it stalls.** Ask a TA. If the account itself is the problem (Enterprise access
 not provisioned, GitHub sign-up blocked), stop there, note it, and send it to the
-instructors by email or the Research AI Slack; the take-home can be done in Claude
-Desktop with a folder on your own machine.
+instructors by email or the Research AI Slack; the take-home can be done without a
+repository, from the dinner folder in `dinner-demo.zip`.
 
 **Working with others.** Neighbours helping each other through sign-ins is faster than
 waiting for a TA.
@@ -62,26 +62,31 @@ are set on one. Teams are announced before class 2.
 
 **The task.** Make the dinner system from the demonstration your own.
 
-1. Take `dinner-demo.zip` from the class 1 folder of the course materials,
-   unzip it, and open the `dinner-demo` folder as a project in Claude Desktop
-   (Projects > + > Use an existing folder). Keep it as its own folder, not inside your
-   course repository, so its `CLAUDE.md` is the only one in play.
+1. In the Code tab of Claude Desktop, start a session on the `dinner` folder inside
+   your course repository: click the project folder control and choose
+   `my-agentic-ai-2027/dinner`. The folder came with the repository. If you have no
+   repository yet, take `dinner-demo.zip` from the class 1 folder of the course
+   materials, unzip it, and open the `dinner` folder it holds instead.
 2. Rewrite `CLAUDE.md` for your household: who eats, dietary needs and dislikes, what
    you cook with, how much time and money you have on a weeknight, and what you like.
-   Rewrite `pantry.md` with what is actually in your kitchen.
+   Rewrite `pantry.md` with what is actually in your kitchen. Edit the files yourself,
+   or tell Claude what to change and read what it proposes.
 3. Change `skills/shopping-list/SKILL.md` to fit how you shop: grouped in the order of
    your store, with quantities for your household, within a budget, or anything else
    you want every list to do.
-4. Ask the same question at all three layers, each in a new conversation, and save
-   each answer:
+4. Ask the same question at all three layers, each in a new session, and save each
+   answer in `dinner/answers.md`:
 
    ```text
    What should I make for dinner tonight? Include a shopping list.
    ```
 
-   First in a chat outside any project, then in a chat in your project, then in a
-   chat in your project with "Follow skills/shopping-list/SKILL.md." added. Keep the
-   question word for word the same, so only the context changes.
+   First in a session on a new, empty folder, made anywhere outside your repository.
+   Then in a session on `dinner`. Then in a session on `dinner` with "Follow
+   skills/shopping-list/SKILL.md." added. Keep the question word for word the same, so
+   only the context changes.
+5. Commit and push what you changed in `dinner/`, with the request from the hands-on,
+   so the instructors can see your kitchen.
 
 **Optional bonus.** List ten or so tasks you do now, or expect to do soon, in research
 or outside it. Mark each one inside or outside your own frontier (are you good at it?)
@@ -95,7 +100,8 @@ like, and bring it to class 2.
 answer most; what it got wrong, or assumed, about you; your change to the skill, and
 what it did. And the bonus, if you made one.
 
-**If you stopped early in the hands-on.** The task needs only Claude Desktop and the
-unzipped folder; the repository can wait for class 2.
+**If you stopped early in the hands-on.** The task needs only Claude Desktop's Code
+tab and the `dinner` folder from `dinner-demo.zip`; the repository, and step 5, can
+wait for class 2.
 
 

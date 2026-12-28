@@ -1,0 +1,15 @@
+{%- extends 'markdown/index.md.j2' -%}
+
+{#- Parameters and code tagged "show" appear in full; all other code is folded. -#}
+{% block input %}
+{%- set tags = cell.metadata.get('tags', []) -%}
+{%- if 'parameters' in tags or 'show' in tags -%}
+{{ super() }}
+{%- else -%}
+<details><summary>Code</summary>
+
+{{ super() }}
+
+</details>
+{%- endif -%}
+{% endblock input %}
